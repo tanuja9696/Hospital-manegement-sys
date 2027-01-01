@@ -1,5 +1,3 @@
-# Hospital-manegement-sys
-Feature Branch:-patient registration 
 # Hospital-manegement-Sys
 ##Project Description
 This project developed as part of an Agile practical assignment to understand team collaboration and version control.
