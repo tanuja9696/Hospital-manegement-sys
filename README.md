@@ -1,5 +1,5 @@
-# Hospital-manegement-sys
-feature branches:doctor-and-appoinment
+# Hospital-Manegement-Sys
+feature branch:doctor-and-appoinment
 Feature Branch:- Billing-report-and-documentation
 Feature Branch:-patient registration 
 Feature Branch:-login
