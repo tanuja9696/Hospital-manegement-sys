@@ -13,4 +13,4 @@ This project developed as part of an Agile practical assignment to understand te
 -Markdown
 ##Branching Strategy
 -main:stable code
--feature branches:logout
+-feature branches:patient registration
