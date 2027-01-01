@@ -2,6 +2,8 @@
 feature branches:doctor-and-appoinment
 Feature Branch:- Billing-report-and-documentation
 Feature Branch:-patient registration 
+Feature Branch:login
+Feature Branch:logout
 # Hospital-manegement-Sys
 ##Project Description
 This project developed as part of an Agile practical assignment to understand team collaboration and version control.
